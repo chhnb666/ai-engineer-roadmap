@@ -1,9 +1,6 @@
 package com.stu.mycollection.a02mylist;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-import java.util.ListIterator;
+import java.util.*;
 import java.util.function.Consumer;
 
 public class A02_ListDemo2 {
@@ -44,6 +41,7 @@ public class A02_ListDemo2 {
         }*/
 
         //5.列表迭代器
+        LinkedList list1 = new LinkedList();
 
         ListIterator<String> it = list.listIterator();
 

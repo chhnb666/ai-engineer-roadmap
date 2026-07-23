@@ -16,7 +16,7 @@ public class A01_ListDemo1 {
 
 //        System.out.println(list);
 //
-//        list.add(1,"eee");//添加元素到指定索引
+//        list.add(1,"eee");//
 //
 //        System.out.println(list);
 //

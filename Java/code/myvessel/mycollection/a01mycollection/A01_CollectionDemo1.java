@@ -1,4 +1,4 @@
-package com.stu.mycollection;
+package com.stu.mycollection.a01mycollection;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -19,8 +19,13 @@ public class A01_CollectionDemo1 {
 
         coll.remove("ccb");  //删除
 
-        boolean cb = coll.contains("cb"); //判断
+        boolean cb = coll.contains("cb"); //判断集合中是否包含"cb"
         System.out.println(cb);
+
+        boolean empty = coll.isEmpty();//判断集合是否为空
+        System.out.println(empty);
+        int size = coll.size();
+        System.out.println(size);//获取集合长度
 
 
         System.out.println(coll);

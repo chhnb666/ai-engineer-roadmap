@@ -1,4 +1,4 @@
-package com.stu.mycollection;
+package com.stu.mycollection.a01mycollection;
 
 import java.util.ArrayList;
 import java.util.Collection;
